@@ -5,4 +5,4 @@
 * [2.2 Tipificação - Inclusão Sincrona](https://github.com/atomicssimply/Atomics/wiki/2.2.-Tipifica%C3%A7%C3%A3o-%E2%80%90-Inclus%C3%A3o-Sincrona)
 * [2.3 Tipificação - Inclusão Assincrona](https://github.com/atomicssimply/Atomics/wiki/1.2.-Tipifica%C3%A7%C3%A3o-%E2%80%90-Inclus%C3%A3o)
 * [2.4 Tipificação - Consulta](https://github.com/atomicssimply/Atomics/wiki/2.4.-Tipifica%C3%A7%C3%A3o-%E2%80%90-Consulta)
-* [2.5 Tipificação - Retorno de Arquivos]()
+* [2.5 Tipificação - Retorno de Arquivos](https://github.com/atomicssimply/Atomics/wiki/2.5.-Tipifica%C3%A7%C3%A3o-%E2%80%90-Retorno-de-Arquivos)
