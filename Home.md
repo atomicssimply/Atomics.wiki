@@ -1,4 +1,4 @@
-* [0. Introdução](https://github.com/atomicssimply/Atomics/wiki/0.-Introducao)
+* [0. Introdução](https://github.com/atomicssimply/Atomics/wiki/0.-Introdução)
 * [1. Ambientes]()
 * [2. Tipificação]()
 * [2.1 Tipificação - Login]()
