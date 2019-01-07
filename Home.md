@@ -1,7 +1,7 @@
 * [0. Introdução](https://github.com/atomicssimply/Atomics/wiki/0.-Introdução)
 * [1. Ambientes](https://github.com/atomicssimply/Atomics/wiki/1.-Ambientes)
 * [2. Tipificação](https://github.com/atomicssimply/Atomics/wiki/2.-Tipifica%C3%A7%C3%A3o)
-* [2.1 Tipificação - Login](https://github.com/atomicssimply/Atomics/wiki/2.1.-Tipificação---Login)
+* [2.1 Tipificação - Login](https://github.com/atomicssimply/Atomics/wiki/2.1.-Tipifica%C3%A7%C3%A3o-%E2%80%90-Login)
 * [2.2 Tipificação - Inclusão Sincrona]()
 * [2.3 Tipificação - Inclusão Assincrona]()
 * [2.4 Tipificação - Consulta]()
